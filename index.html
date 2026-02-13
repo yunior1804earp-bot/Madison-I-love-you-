@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>My Valentine</title>
+<style>
+body{
+    font-family: Georgia, serif;
+    background-color: white;
+    color: black;
+    text-align: center;
+    padding: 40px;
+}
+button{
+    padding: 10px 20px;
+    font-size: 18px;
+    margin: 10px;
+    cursor: pointer;
+}
+.poem{
+    display: none;
+    margin-top: 30px;
+    white-space: pre-wrap;
+}
+</style>
+</head>
+<body>
+
+<h1>❤️ My Love ❤️</h1>
+
+<h2>Will you be my Valentine?</h2>
+
+<button onclick="showPoems()">YES</button>
+<button onclick="alert('You can try again ❤️')">NO</button>
+
+<div id="poems">
+
+<div class="poem">
+POEM 1
+
+From the moment you entered my life,
+the world rearranged itself quietly,
+like the stars had been waiting for your name
+before shining the way they do.
+
+Every morning when I wake up,
+it is your face that my soul searches for,
+your voice that my heart remembers,
+your existence that gives meaning to my breath.
+
+You are not just someone I love.
+You are the reason love feels sacred.
+</div>
+
+<div class="poem">
+POEM 2
+
+If I could gather every sunrise
+and wrap it around your shoulders,
+it would still not match
+the warmth you bring into my life.
+
+You walk beside me,
+and suddenly every path becomes destiny,
+every second becomes eternal,
+every silence becomes poetry.
+
+Loving you feels like discovering
+that my heart was created
+only to recognize yours.
+</div>
+
+<div class="poem">
+POEM 3
+
+When the night falls,
+and the world grows quiet,
+I think about the universe,
+and how impossible it seems
+that out of billions of souls,
+mine found yours.
+
+And yet here we are —
+two hearts beating,
+as if they were written
+in the same sacred chapter.
+</div>
+
+<div class="poem">
+POEM 4
+
+There are moments when I look at you
+and I feel something deeper than emotion —
+something ancient,
+something eternal,
+something that feels like destiny.
+
+As if we have loved before.
+As if we will love again.
+In every life.
+In every universe.
+</div>
+
+<div class="poem">
+POEM 5
+
+Your smile carries galaxies.
+Your eyes hold entire constellations.
+Your laugh feels like heaven
+opened its doors just for me.
+
+You are my peace in chaos,
+my calm in every storm,
+my forever in a world
+that never stops changing.
+</div>
+
+<div class="poem">
+POEM 6
+
+If love were a book,
+ours would be written
+with golden ink across eternity.
+
+And I would read it again and again,
+just to feel the way my heart trembles
+when it whispers your name.
+
+You are my miracle.
+My answered prayer.
+My greatest blessing.
+</div>
+
+<div class="poem">
+TE AMO COMO NO TIENES IDEA,
+cada momento a tu lado es una nueva aventura por vivir,
+cada pensamiento por las mañanas eres tu lo que quiero aquí,
+llenas de felicidad mi vida y te amo y amare en cada vida,
+en cada universo.
+</div>
+
+</div>
+
+<script>
+function showPoems(){
+    var poems = document.getElementsByClassName("poem");
+    for(var i = 0; i < poems.length; i++){
+        poems[i].style.display = "block";
+    }
+}
+</script>
+
+</body>
+</html>
